@@ -1,0 +1,15 @@
+# Data
+data/
+
+# Environment
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
